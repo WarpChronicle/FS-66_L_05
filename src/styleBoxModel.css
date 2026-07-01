@@ -1,0 +1,28 @@
+body {
+    background: whitesmoke;
+    margin: 0;
+}
+
+.outer1 {
+    height: 200px;
+    background: blue;
+    /*padding-top: 20px;*/
+    /*padding-left: 20px;*/
+    /*padding-right: 300px;*/
+    margin-bottom: 10px;
+    /*padding: 1px;*/
+    border: 1px solid black;
+}
+.outer2 {
+    height: 200px;
+    /*padding: 30px;*/
+    background: green;
+    margin: 10px auto;
+    width: 50%;
+}
+.inner1 {
+    height: 100px;
+    background: red;
+    width: 75%;
+    margin: 10px auto;
+}
